@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Colab & Jupyter
+.ipynb_checkpoints
+.local
+
+# Dataset & Local Models
+real_vs_fake/
+*.zip
+kaggle.json
+model_skripsi_92persen.keras
+model_skripsi_92persen.h5
+temp_github_*
+clean_*
